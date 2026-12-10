@@ -1,0 +1,6 @@
+{
+  "name": "စာရေးကိရိယာနှင့် မိတ္တူဆိုင် POS",
+  "description": "မြန်မာ စာရေးကိရိယာနှင့် မိတ္တူဆိုင်သုံး အရောင်းမှတ်တမ်း၊ အမြတ်ခွဲဝေမှုနှင့် ငွေစာရင်းစီမံခန့်ခွဲမှုစနစ်",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
